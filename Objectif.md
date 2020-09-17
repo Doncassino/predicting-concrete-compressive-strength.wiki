@@ -1,0 +1,3 @@
+L'objectif de l'Application est de pouvoir prédire la résistance à la compression du béton grâce à une base de donnée d'Essais en Laboratoire de 1030 échantillons sur laquelle a tourné des algorithmes de Machine Learning et de Deep Learning. Base de données: [datasets_compressive_strength_concrete.csv](https://esilab.s3.eu-west-3.amazonaws.com/datasets_compressive_strength_concrete.csv)
+
+Le Notebook suivant présente l'analyse: Testez l'application directement: lien vers le [Notebook](https://colab.research.google.com/drive/1okQIlRNIpAuLSbKngyIhBIzj4aXyVOl2?usp=sharing)
