@@ -1,0 +1,9 @@
+La résistance à la compression est la capacité d'un matériau ou d'une structure à résister à des charges tendant à réduire la taille, par opposition à la résistance à la traction, qui représente la capacité de matériau à résister aux charges tendant à l'allonger.
+
+La résistance à la compression est l'une des propriétés techniques les plus importantes du béton. C'est une pratique industrielle standard que le béton soit classé en fonction des grades. Cette qualité n'est rien d'autre que la résistance à la compression du cube ou du cylindre de béton. Les échantillons de cube ou de cylindre sont généralement testés sous une machine d'essai de compression pour obtenir la résistance à la compression du béton. Les conditions de test varient d'un pays à l'autre en fonction du code de conception.
+
+La résistance à la compression du béton est une fonction hautement non linéaire de l'âge et des ingrédients. Ces ingrédients comprennent le ciment, le laitier de haut fourneau, les cendres volantes, l'eau, le superplastifiant, l'agrégat grossier et l'agrégat fin.
+
+La résistance à la compression réelle du béton (MPa) pour un mélange donné sous un âge spécifique (jours) a été déterminée en laboratoire. Les données sont sous forme brute (non mises à l'échelle).
+
+La résistance à la compression du béton peut être calculée par la charge de rupture divisée par la section transversale résistant à la charge et rapportée en livres par pouce carré en unités usuelles aux États-Unis et en méga pascals (MPa) en unités SI. Les exigences de résistance à la compression du béton peuvent varier de 2500 psi (17 MPa) pour le béton résidentiel à 4000 psi (28 MPa) et plus dans les structures commerciales. Des résistances plus élevées allant jusqu'à 70 MPa (10 000 psi) sont spécifiées pour certaines applications.
